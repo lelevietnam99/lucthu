@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cổng Ôn Tập Môn Hán Cổ</title>
+    <style>
+        :root {
+            --primary-color: #8e44ad;
+            --secondary-color: #2c3e50;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-color: #333;
+            --hover-color: #f39c12;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        header p {
+            margin: 10px 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .grid-menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .menu-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            text-decoration: none;
+            color: var(--text-color);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary-color);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .menu-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border-top-color: var(--hover-color);
+        }
+        .card-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #ecf0f1;
+            line-height: 1;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .menu-card:hover .card-number {
+            color: #fdebd0;
+        }
+        .card-title {
+            font-size: 1.4rem;
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .card-desc {
+            font-size: 1rem;
+            color: #7f8c8d;
+            flex-grow: 1;
+        }
+        .card-action {
+            margin-top: 20px;
+            font-weight: bold;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .menu-card:hover .card-action {
+            color: var(--hover-color);
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #95a5a6;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>BÀI KIỂM TRA LẦN 7 Ở NHÀ - MÔN HÁN CỔ</h1>
+        <p>Học kỳ 1 Năm 1 Khóa X - Khoa Phật Học Từ Xa</p>
+    </header>
+
+    <div class="container">
+        <div class="grid-menu">
+            
+            <a href="https://lelevietnam99.github.io/bai7-1/" class="menu-card">
+                <div class="card-number">I</div>
+                <div class="card-title">Phân loại theo Số thứ tự</div>
+                <div class="card-desc">Bảng 75 chữ Hán. Ôn tập điền số thứ tự tương ứng vào 6 nhóm cấu tạo Lục thư (Tượng hình, Chỉ sự, Hội ý, Hình thanh, Chuyển chú, Giả tá).</div>
+                <div class="card-action">Bắt đầu ôn tập &rarr;</div>
+            </a>
+
+            <a href="https://lelevietnam99.github.io/bai7-2/" class="menu-card">
+                <div class="card-number">II</div>
+                <div class="card-title">Phân loại theo Chữ Hán</div>
+                <div class="card-desc">Bảng 75 chữ Hán. Ôn tập điền trực tiếp mặt chữ vào 6 nhóm cấu tạo Lục thư kèm hệ thống tra cứu nhanh.</div>
+                <div class="card-action">Bắt đầu ôn tập &rarr;</div>
+            </a>
+
+            <a href="https://lelevietnam99.github.io/bai7-3/" class="menu-card">
+                <div class="card-number">III</div>
+                <div class="card-title">Giải thích chi tiết (Flashcard)</div>
+                <div class="card-desc">Hệ thống Thẻ ghi nhớ giải thích ý nghĩa cấu tạo chữ Hán theo Lục thư, tích hợp thơ ca và Mẹo ghi nhớ (Mnemonics).</div>
+                <div class="card-action">Bắt đầu ôn tập &rarr;</div>
+            </a>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Hệ thống ôn tập tĩnh xây dựng trên GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
